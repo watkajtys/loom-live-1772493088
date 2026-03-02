@@ -1,6 +1,6 @@
 **
-*   **Name:** Mise
-*   **Palette:** Alabaster (Background) / Charcoal (Text) / Cobalt Blue (Accents & Active States)
-*   **Typography:** Primary: Clean Grotesk Sans-Serif (for immediate legibility of steps and ingredients) / Secondary: Elegant Italic Serif (for secondary notes and textures)
+* **Name:** Spindle
+* **Palette:** Deep Slate Blue (backgrounds), Dark Navy (panels), Bright Cyan (accents/logic highlights), Stark White (primary text).
+* **Typography:** Modern Geometric Sans-Serif (for headers, UI elements, and narrative body text) paired with a crisp Monospace (for node IDs, system variables, and conditional logic expressions).
 
-3
+6
